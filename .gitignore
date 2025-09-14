@@ -1,0 +1,10 @@
+# Power BI temporary/autosave files
+*.pbix~
+
+# Python cache (if you add scripts later)
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
